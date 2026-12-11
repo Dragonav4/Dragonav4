@@ -9,6 +9,9 @@ Warsaw, Poland · Computer Science @ PJATK (B.Sc., 2027)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-danyild-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danyild/)
 [![Email](https://img.shields.io/badge/Email-daniliandan%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:daniliandan@gmail.com)
 [![LeetCode](https://img.shields.io/badge/LeetCode-Dragonav4ik-FFA116?style=flat&logo=leetcode&logoColor=black)](https://leetcode.com/u/Dragonav4ik/)
+
+[![Claude Certified Architect](https://img.shields.io/badge/Claude_Certified_Architect-Professional-D97757?style=flat&logo=anthropic&logoColor=white)](https://www.credly.com/badges/dd2de579-756e-4735-8dbe-0bf50f1b3d1d)
+[![Claude Certified Developer](https://img.shields.io/badge/Claude_Certified_Developer-Professional-D97757?style=flat&logo=anthropic&logoColor=white)](https://www.credly.com/badges/f8dd7de5-c337-4877-8149-0a28ab6322a5)
 [![Claude Certified Developer](https://img.shields.io/badge/Claude_Certified_Developer-Foundations-D97757?style=flat&logo=anthropic&logoColor=white)](https://www.credly.com/badges/1d1fdc15-4f47-42d7-b910-df12f934a2d3)
 
 </div>
