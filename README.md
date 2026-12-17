@@ -12,7 +12,7 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cards/languages-light.svg"><img src="cards/languages-dark.svg" width="49%" alt="Languages I work with now, by share of code in my public repos: C# 37%, Python 26%, TypeScript 14%, Kotlin 8%, C++ 6%, C 4%, Other 5%"></picture>
 </p>
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cards/streak-light.svg"><img src="cards/streak-dark.svg" width="100%" alt="336 contributions in the last year. Longest streak 13 days, current streak 1 day."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cards/streak-light.svg"><img src="cards/streak-dark.svg" width="100%" alt="336 contributions in the last year. Longest streak 13 days, current streak 0 days."></picture>
 </p>
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="cards/projects-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cards/projects-light.svg"><img src="cards/projects-dark.svg" width="100%" alt="projects"></picture>
